@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=70.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crooper-kvcx"
+version = "2.1.0"
+description = "Crooper KVCX-Engine(TM) — Inline RoPE KV-Cache Compression SDK & NVIDIA NIXL / vLLM Transport Plugin"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [{ name = "Crooper Silicon Systems", email = "pilot@crooper.net" }]
+keywords = ["llm", "kv-cache", "rope", "nixl", "vllm", "cxl", "rdma", "disaggregated-inference", "fpga", "asic"]
+
+[project.urls]
+Homepage = "https://crooper.net"
+"Hardware Pilot" = "https://crooper.net/pilot"
+
+[tool.setuptools.packages.find]
+where = ["python"]

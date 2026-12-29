@@ -1,0 +1,32 @@
+CROOPER SILICON SYSTEMS — DUAL EVALUATION & INTEGRATION LICENSE
+========================================================================
+Product: Crooper KVCX-Engine(TM) Transport SDK & NIXL Plugin
+UK Patent Pending: GB2628272.3 | https://crooper.net
+========================================================================
+
+1. OPEN-SOURCE INTEGRATION WRAPPERS & BENCHMARK HARNESS (BSD-3-Clause)
+All source files under `include/`, `plugins/`, `python/`, and `benchmarks/`
+are licensed under the BSD 3-Clause License to permit frictionless integration
+with NVIDIA Dynamo / NIXL, vLLM, SGLang, LMCache, and Mooncake.
+
+2. PRECOMPILED NATIVE EVALUATION BINARIES (`bin/win-x64/kvcx_core.dll` and
+   `bin/linux-x64/libkvcx_core.so`) — CROOPER EVALUATION EULA (v1.1)
+The precompiled KVCX-Engine(TM) binary modules are proprietary, patent-pending
+trade secrets of Crooper Silicon Systems. Subject to these terms, Crooper grants
+you a non-exclusive, non-transferable, revocable, internal non-commercial
+evaluation license on one (1) hardware host (`Host-DNA`) capped strictly at
+forty (40) calendar days and five hundred million (500,000,000) KV-tokens:
+
+  (a) NO REVERSE ENGINEERING OR TAMPERING: You shall not decompile, disassemble,
+      patch, hook, fault-inject, or reverse engineer the binary modules, nor
+      circumvent or tamper with the Ed25519 signature verification, Host-DNA
+      binding, monotonic clock checks, or 500M-token metering logic.
+  (b) FAIL-SAFE EXPIRY: Upon reaching 40 calendar days or 500,000,000 KV-tokens,
+      the binary automatically transitions to 1.00x uncompressed BF16 pass-through.
+  (c) PRODUCTION / FPGA / ASIC RTL LICENSING: For 40-day encrypted AMD Alveo(TM)
+      U280/U250 FPGA hardware pilots, visit https://crooper.net/pilot. For
+      commercial SmartNIC, DPU, or CXL controller RTL licensing, contact
+      legal@crooper.net or ceo@crooper.net.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT
+SHALL CROOPER'S AGGREGATE LIABILITY EXCEED USD $0.00.

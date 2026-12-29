@@ -1,0 +1,2 @@
+include bin/win-x64/kvcx_core.dll
+include bin/linux-x64/libkvcx_core.so
